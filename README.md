@@ -26,7 +26,6 @@ The application allows customers to join the queue, view waiting customers, call
 | GET | `/api/queue/{id}` | Get customer by ID |
 | POST | `/api/queue/next` | Call the next customer |
 | DELETE | `/api/queue/{id}` | Remove a customer from the queue |
-| GET | `/api/queue/{id}` | Get customer's position in the queue |
 
 ## Database
 
